@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Tyvora/static/css/main.4934270f.css",
+    "main.js": "/Tyvora/static/js/main.c05b818b.js",
+    "static/js/453.20359781.chunk.js": "/Tyvora/static/js/453.20359781.chunk.js",
+    "static/media/hero.png": "/Tyvora/static/media/hero.98bcd26dff3e66bae78e.png",
+    "index.html": "/Tyvora/index.html",
+    "main.4934270f.css.map": "/Tyvora/static/css/main.4934270f.css.map",
+    "main.c05b818b.js.map": "/Tyvora/static/js/main.c05b818b.js.map",
+    "453.20359781.chunk.js.map": "/Tyvora/static/js/453.20359781.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4934270f.css",
+    "static/js/main.c05b818b.js"
+  ]
+}
